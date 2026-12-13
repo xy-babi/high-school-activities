@@ -1,0 +1,10 @@
+let x = parseFloat(prompt("enter first number"));
+let y = parseFloat(prompt("enter second number"));
+let a = x + y;
+let s = x - y;
+let d = x / y;
+let m = x * y;
+document.write("addition of above numbers is=" + a);
+document.write("<br>subtraction of above numbers is=" + s);
+document.write("<br>division of above numbers is=" + d);
+document.write("<br>multiplication of above numbers is=" + m);
